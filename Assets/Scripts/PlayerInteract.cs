@@ -4,25 +4,22 @@ using UnityEngine;
 using UnityEngine.InputSystem.XR;
 using UnityEngine.InputSystem;
 using System.Numerics;
+using System;
+using UnityEditor.Experimental.GraphView;
 
 public class PlayerInteract : MonoBehaviour
 {
-    
-    [SerializeField]
-    private float interactDistance = 3f;
+    public Camera cam;
+    public float interactDistance = 3.5f;
 
-    [SerializeField]
-    private LayerMask mask;
-    private VoltUI playerUI;
-    private Input input;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        playerUI = GetComponent<VoltUI>();
-        input = GetComponent<Input>();
+        
     }
 
-    // Update is called once per frame
+    void Update()
+    {
+        Ray ray new ray(cam.transform.position, cam.transform.Direction, )
+    }
     
 }
